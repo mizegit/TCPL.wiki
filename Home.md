@@ -1,4 +1,3 @@
-	Welcome to the TCPL wiki!
 	set nocp
 	set tabstop=4
 	set shiftwidth=4
