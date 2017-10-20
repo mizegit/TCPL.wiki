@@ -1,4 +1,4 @@
-Welcome to the TCPL wiki!
+`Welcome to the TCPL wiki!
 set nocp
 set tabstop=4
 set shiftwidth=4
@@ -24,4 +24,4 @@ set fileencoding=utf-8
 set cindent
 " menu 
 source $VIMRUNTIME/delmenu.vim
-source $VIMRUNTIME/menu.vim
+source $VIMRUNTIME/menu.vim`
